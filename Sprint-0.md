@@ -8,7 +8,7 @@
 * Actualizar Readme
 * Revisar/Actualizar Diagrama de Clase
 * DER(Diagrama Entidad-Relación)
---- 
+
 ***
 
 # 2025-08-19 | [Dayli Equipo 1A]
