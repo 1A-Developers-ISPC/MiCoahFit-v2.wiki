@@ -4,25 +4,25 @@
 <h1 align="center"> 🏋️ Bienvenido a la Wiki de MiCoahFit-v2 </h1>
 <br>
 
-MiCoachFit-v2 es una aplicación web innovadora diseñada para simplificar la gestión de clases grupales para entrenadores personales. El objetivo se centra en brindar a los coaches una herramienta intuitiva que les permita organizar sus horarios, controlar la capacidad de sus clases y ofrecer a sus clientes una experiencia de reserva de turnos fluida y sencilla.
+MiCoachFit es una aplicación web innovadora diseñada para simplificar la gestión de clases grupales para entrenadores personales. El objetivo se centra en brindar a los coaches una herramienta intuitiva que les permita organizar sus horarios, controlar la capacidad de sus clases y ofrecer a sus clientes una experiencia de reserva de turnos fluida y sencilla.
 
-Nuestra mision busca resolver se vincula con la complejidad a la que se enfrentan los entrenadores al coordinar un alto volumen de clientes en clases grupales, manteniendo a la vez un número limitado de participantes para asegurar una atención personalizada y de calidad. MiCoachFit-v2 optimiza este proceso, facilitando a los entrenadores la definición de la capacidad máxima de cada clase y permitiendo a los alumnos reservar su lugar de forma autónoma.
+Nuestra misión busca resolver se vincula con la complejidad a la que se enfrentan los entrenadores al coordinar un alto volumen de clientes en clases grupales, manteniendo a la vez un número limitado de participantes para asegurar una atención personalizada y de calidad. MiCoachFit-v2 optimiza este proceso, facilitando a los entrenadores la definición de la capacidad máxima de cada clase y permitiendo a los alumnos reservar su lugar de forma autónoma.
 
 ## 📚 Secciones de la Wiki
 
-- [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
+- [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/%F0%9F%93%84-IEEE-830)  
 Especificación completa de requisitos de software del proyecto MiCoachFit-v2.
 
-- [🌊 Workflow](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Workflow)  
+- [🌊 Workflow](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
 Guía de Workflow de Bienestar Plus: De la Idea a la Implementación.
 
-- [📈 Diseño del Software ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Dise%C3%B1o-del-Software)  
+- [📈 Diseño del Software ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
 Guía de Diagramas para Bienestar Plus: Un Lenguaje Visual para la Arquitectura del Sistema.
 
-- [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Scrum:-Ceremonias-y-Artefactos)  
-Documentación para mostrar de forma clara y transparente nuestra Implementación del marco de trabajo Scrum en el proyecto BienestarPlus.
+- [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
+Documentación para mostrar de forma clara y transparente nuestra Implementación del marco de trabajo Scrum en el proyecto MiCoachFit.
 
-- [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
+- [🧱 Etapa de Maquetado](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
 Informe general acerca de la etapa de maquetado.
 
 ---
