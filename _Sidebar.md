@@ -2,5 +2,5 @@
 
 ## [🏠Home](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/%F0%9F%8F%A0Home)
 ## [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/%F0%9F%93%84-IEEE-830)
-## [Preguntas Frecuentes](Preguntas-Frecuentes)
-## [Contacto](Contacto)
+## [🏃 Sprints Reviews y Retrospectives](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Sprints-Review-y-Retrospective)
+## [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Scrum:-Ceremonias-y-Artefactos)
