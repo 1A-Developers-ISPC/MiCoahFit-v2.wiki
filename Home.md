@@ -9,4 +9,4 @@
 
 ## Notas
 
-** * Reunión para organizar las tareas, relacionadas con el documento IEEE 830 y prepararnos para la grabación del video con la explicación de nuestra historia, organización, metas y objetivos.**
+* Reunión para organizar las tareas, relacionadas con el documento IEEE 830 y prepararnos para la grabación del video con la explicación de nuestra historia, organización, metas y objetivos.**
