@@ -144,8 +144,6 @@
 
 ## 🔄 Sprint Retrospective
 
-- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20(Sprint2)/5578567)
-
 ## 📆 Fecha: `XX/08/2025`
 
 ### 👥 Participantes:
