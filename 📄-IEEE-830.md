@@ -107,34 +107,56 @@ Este documento orientado con el estándar IEEE 830 busca detallar las funciones 
 
 ### Gestión de Reservas
 
-- **RF-06:** Permitir el registro de nuevos usuarios mediante formulario.
-- **RF-07:** Permitir inicio de sesión de usuarios registrados.
-- **RF-08:** Validar credenciales e informar errores de inicio de sesión.
+- **RF-04:** Permitir el registro de nuevos usuarios mediante formulario.
+- **RF-05:** Permitir inicio de sesión de usuarios registrados.
+- **RF-06:** Validar credenciales e informar errores de inicio de sesión.
 
-### Módulo de Registro de Hábitos
+### Gestión de Personas/Alumnos
 
-- **RF-09:** Permitir el registro diario de alimentación, sueño, ejercicio e hidratación.
-- **RF-10:** Almacenar cada registro con fecha y hora.
+- **RF-07:** Registro de alumnos con información básica (nombre y apellido, correo, teléfono).
+- **RF-08:** Historial de reservas por alumno.
+- **RF-09:** Posibilidad de comunicarse con alumnos (mensajes integrando con otros medios como whatsapp).
+- **RF-10:** Mensajes de notificación o alerta para dar aviso de eventualidades (clases suspendidas, promociones, otros).
 
 ### Módulo de Notificaciones
 
 - **RF-11:** Enviar recordatorios diarios para completar registros.
 - **RF-12:** Permitir al usuario activar o desactivar notificaciones.
 
+## 3.2 Requerimientos No Funcionales
+
+### Diseño Responsivo
+
+- **RNF-01:** La aplicación debe adaptarse automáticamente a distintos tamaños de pantalla (PC, tablet, smartphone).
+- **RNF-02:** Se utilizarán tecnologías como CSS  y frameworks como Bootstrap para garantizar una experiencia fluida en cualquier dispositivo. 
+
+### Rendimiento
+
+- **RNF-03:** El sistema debe cargar las páginas en menos de 3 segundos bajo condiciones normales de red.
+- **RNF-04:** Las operaciones de reserva, edición de clases y autenticación deben ejecutarse en tiempo real sin demoras perceptibles. 
+
+### Seguridad
+
+- **RNF-05:** Toda la comunicación entre cliente y servidor debe estar cifrada mediante HTTPS.
+- **RNF-06:** Los datos personales y credenciales de los usuarios serán almacenados de forma segura utilizando algoritmos de hash y encriptación.
+- **RNF-07:** Se aplicarán políticas de control de acceso para evitar que usuarios no autorizados accedan a funciones restringidas.
+
+### Accesibilidad para personas con discapacidad visual
+
+- **RNF-08:** La interfaz será compatible con lectores de pantalla como NVDA y JAWS.
+- **RNF-09:** Se utilizarán etiquetas ARIA y estructuras semánticas para facilitar la navegación.
+- **RNF-10:** Se garantizará un contraste adecuado entre texto y fondo, y se ofrecerá la posibilidad de aumentar el tamaño de fuente.
+
+### Diseño Modular
+
+- **RNF-11:** La aplicación debe estar diseñada de forma modular, permitiendo que sus componentes (gestión de clases, reservas, autenticación, etc.) estén desacoplados y sean independientes.
+- **RNF-12:** Esto facilitará el mantenimiento, la escalabilidad y la incorporación de nuevas funcionalidades sin afectar al sistema completo.
+- **RNF-13:** Cada módulo debe tener una responsabilidad clara y comunicarse con otros mediante interfaces bien definidas.
+
+
 ## 3.1.1 Product Backlog
 
-| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
-|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-| US01 | Como usuario, quiero poder ver al llegar al ingresar al sitio una landing page a la que volver como HOME del sitio.                             | ALTA      | Completada |
-| US02 | Como usuario, quiero poder ver una página informativa con la descripción del proyecto y el equipo de trabajo.                                                        | ALTA      | Completada |
-| US03 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta.      | ALTA      | Completada |
-| US04 | Como usuario, quiero ver una navbar que me permita navegar por las diferentes secciones del sitio de manera cómoda.                                         | ALTA     | Completada |
-| US05 | Como usuario, quiero ver un footer que contenga la información pertinente de la organización, como logo, ubicación, contacto, redes sociales.                                        | ALTA     | Completada |
-| US06 | Como usuario, quiero iniciar sesión para acceder a mis datos registrados.                             | BAJA     | Completada |
-| US07 | Como usuario, al iniciar sesión quiero poder ver la página de mi perfil, que muestre mis datos y la sección mis hábitos, con acceso a la sección de mi Tablero.                                                   | ALTA      | Completada |
-| US08 | Como usuario, quiero cargar, ver, editar, borrar, mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento en mi perfil.                                                 | ALTA      | Completada |
- | US09 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar en mi Tablero.                                                 | BAJA      | Completada |
-| US10 | Como usuario, quiero recibir recordatorios diarios para no olvidar completar mis hábitos.                                                 | BAJA      | Pendiente |
-| US11 | Como usuario, quiero ver una checklist diaria del progreso de mis objetivos de bienestar completados.                                                 | BAJA      | Pendiente |
-| US12 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                                 | BAJA      | Completada |
-| US13 | Como administrador, quiero visualizar estadísticas generales de uso del sistema                                                 | BAJA | Pendiente |
+| ID            | Descripción                                                                          |
+|---------------|--------------------------------------------------------------------------------------|
+| US01          | Como entrenador personal, quiero tener un calendario digital donde pueda ver todas mis clases grupales programadas, para poder organizar mi semana de forma eficiente y no tener conflictos de horario y sobrepoblación.                                |
+| US01          | Como cliente de un entrenador personal, quiero poder ver horarios de clases disponibles y reservar mi lugar en una clase específica según mi preferencia.                                |
