@@ -36,6 +36,6 @@ Informe general acerca de la etapa de maquetado.
 - Participación activa de los integrantes del equipo.
 - Visión de la evolución del proyecto.
 
-Gracias por visitar la Wiki de **MiCoachFit**. ¡Esperamos que disfrutes explorando nuestro proyecto!
+Gracias por visitar la Wiki de **MiCoachFit-v2**. ¡Esperamos que disfrutes explorando nuestro proyecto!
 
 ---
