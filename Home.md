@@ -6,7 +6,7 @@
 
 MiCoachFit-v2 es una aplicación web innovadora diseñada para simplificar la gestión de clases grupales para entrenadores personales. El objetivo se centra en brindar a los coaches una herramienta intuitiva que les permita organizar sus horarios, controlar la capacidad de sus clases y ofrecer a sus clientes una experiencia de reserva de turnos fluida y sencilla.
 
-Nuestra mision busca resolver se vincula con la complejidad a la que se enfrentan los entrenadores al coordinar un alto volumen de clientes en clases grupales, manteniendo a la vez un número limitado de participantes para asegurar una atención personalizada y de calidad. MiCoachFit optimiza este proceso, facilitando a los entrenadores la definición de la capacidad máxima de cada clase y permitiendo a los alumnos reservar su lugar de forma autónoma.
+Nuestra mision busca resolver se vincula con la complejidad a la que se enfrentan los entrenadores al coordinar un alto volumen de clientes en clases grupales, manteniendo a la vez un número limitado de participantes para asegurar una atención personalizada y de calidad. MiCoachFit-v2 optimiza este proceso, facilitando a los entrenadores la definición de la capacidad máxima de cada clase y permitiendo a los alumnos reservar su lugar de forma autónoma.
 
 ## 📚 Secciones de la Wiki
 
