@@ -6,3 +6,6 @@
 ## [🤹🏻 Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Scrum:-Ceremonias-y-Artefactos)
 ## [🌊 Workflow](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Workflow)
 * [🌳 Branching](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Branching)
+## [📈 Modelado y Diseño de la App ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Modelado-y-Dise%C3%B1o-de-la-App)  
+* [📈 Diagrama de Clases ]()
+* [📈 Diagrama de Entidad Relacion ]()  
