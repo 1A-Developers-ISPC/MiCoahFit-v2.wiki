@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/1A-Developers-ISPC/MiCoahFit-v2/blob/main/img/logo-micoachfit/icono-color-MiCoachFit.png" width="600" height="400">
+<img src="https://github.com/1A-Developers-ISPC/MiCoahFit-v2/blob/main/img/logo-micoachfit/icono-color-MiCoachFit.png" width="400" height="400">
 </div>
 <h1 align="center"> 🏋️ Bienvenido a la Wiki de MiCoahFit-v2 </h1>
 <br>
