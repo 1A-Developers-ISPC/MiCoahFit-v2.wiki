@@ -5,7 +5,7 @@
 ---
 
 ## ✅ Sprint Review
-## 📆 Fecha: `25/08/2025`
+## 📆 Fecha: `XX/08/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
@@ -30,9 +30,7 @@
 
 ## 🔄 Sprint Retrospective
 
-- Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20(sprint1)/5565165)
-
-## 📆 Fecha: `22/05/2025`
+## 📆 Fecha: `XX/05/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
@@ -70,24 +68,23 @@
 ---
 
 ## ✅ Sprint Review
-## 📆 Fecha: `12/06/2025`
+## 📆 Fecha: `XX/06/2025`
 
 ### 👥 Participantes:
-- **Scrum Master:** `Miranda, Franco Rodrigo`
-- **Product Owner:** `Rojas Corsico, Ivana`
-- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
+- **Scrum Master:** `Carlos Balbastro`
+- **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
 
 
 ### ✅ Historias completadas:
 
 | ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
 |------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-| FEAT01 | Portafolio Santiago Bustos.                             | ALTA      | Completada |
-| FEAT02 | Portafolio Eric Heredia.                                                        | ALTA      | Completada |
-| FEAT03| Portafolio Franco Miranda.      | ALTA      | Completada |
-| FEAT04 | Portafolio Nahir Ñañez.                                         | ALTA     | Completada |
-| FEAT05 | Portafolio Matias Rios.                                        | ALTA     | Completada |
-| FEAT06 | Portafolio Cristian Vellio.                             | ALTA | Completada |
+| FEAT01 | Portafolio Eric Heredia.                             | ALTA      | Completada |
+| FEAT02 | Portafolio Ruben Dario.                                                        | ALTA      | Completada |
+| FEAT03| Portafolio Santiago Nievas.      | ALTA      | Completada |
+| FEAT04 | Portafolio Carlos Balbastro.                                         | ALTA     | Completada |
+| FEAT05 | Portafolio Kiara Fernandez.                                        | ALTA     | Completada |
+| FEAT06 | Portafolio Maximino Moyano.                             | ALTA | Completada |
 
 
 
@@ -95,7 +92,7 @@
 
 - Para visualizar el documento visita [aquí](https://ideaboardz.com/for/Retrospectiva%20(Sprint2)/5578567)
 
-## 📆 Fecha: `12/06/2025`
+## 📆 Fecha: `XX/06/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Miranda, Franco Rodrigo`
@@ -123,12 +120,11 @@
 ---
 
 ## ✅ Sprint Review
-## 📆 Fecha: `24/08/2025`
+## 📆 Fecha: `XX/08/2025`
 
 ### 👥 Participantes:
-- **Scrum Master:** `Miranda, Franco Rodrigo`
-- **Product Owner:** `Rojas Corsico, Ivana`
-- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Vellio, Cristian Adrian`
+- **Scrum Master:** `Carlos Balbastro`
+- **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
 
 
 ### ✅ Historias completadas:
@@ -153,8 +149,8 @@
 ## 📆 Fecha: `XX/08/2025`
 
 ### 👥 Participantes:
-- **Scrum Master:** `Vellio, Cristian Adrian`
-- **Dev Team:** `Bustos, Santiago Andres Roque`, `Heredia, Eric Victor Hugo`, `Ñañez, Nahir Nicolas`, `Ríos, Matías León Bordón`, `Miranda, Franco Rodrigo`
+- **Scrum Master:** `Carlos Balbastro`
+- **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
 
 ### ✅ ¿Qué salió bien?
 
