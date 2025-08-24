@@ -10,7 +10,7 @@ Nuestra mision busca resolver se vincula con la complejidad a la que se enfrenta
 
 ## 📚 Secciones de la Wiki
 
-- [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/%F0%9F%93%84-IEEE-830)  
+- [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
 Especificación completa de requisitos de software del proyecto MiCoachFit-v2.
 
 - [🌊 Workflow](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Workflow)  
