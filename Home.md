@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://github.com/1A-Developers-ISPC/MiCoahFit-v2/blob/main/img/logo-micoachfit/icono-color-MiCoachFit.png" width="400" height="400">
 </div>
-<h1 align="center"> 🏋️ Bienvenido a la Wiki de MiCoahFit-v2 </h1>
+<h1 align="center"> 🏋️ Bienvenido a la Wiki de MiCoachFit-v2 </h1>
 <br>
 
 MiCoachFit es una aplicación web innovadora diseñada para simplificar la gestión de clases grupales para entrenadores personales. El objetivo se centra en brindar a los coaches una herramienta intuitiva que les permita organizar sus horarios, controlar la capacidad de sus clases y ofrecer a sus clientes una experiencia de reserva de turnos fluida y sencilla.
