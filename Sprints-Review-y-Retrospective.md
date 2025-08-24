@@ -1,6 +1,6 @@
 # 🌀 Sprint Review & Retrospective
 
-## 📅 Sprint: `Sprint N°1`
+## 📅 Sprint: `Sprint N°0`
 
 ---
 
@@ -16,16 +16,9 @@
 
 | ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
 |------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-| US01 | Como usuario, quiero poder ver al llegar al ingresar al sitio una landing page a la que volver como HOME del sitio.                             | ALTA      | Completada |
-| US02 | Como usuario, quiero poder ver una página informativa con la descripción del proyecto y el equipo de trabajo.                                                        | ALTA      | Completada |
-| US03 | Como usuario, quiero registrarme con mi correo electrónico y contraseña para poder crear una cuenta.      | ALTA      | Completada |
-| US04 | Como usuario, quiero ver una navbar que me permita navegar por las diferentes secciones del sitio de manera cómoda.                                         | ALTA     | Completada |
-| US05 | Como usuario, quiero ver un footer que contenga la información pertinente de la organización, como logo, ubicación, contacto, redes sociales.                                        | ALTA     | Completada |
-| US06 | Como usuario, quiero iniciar sesión para acceder a mis datos registrados.                             | BAJA     | Completada |
-| US07 | Como usuario, al iniciar sesión quiero poder ver la página de mi perfil, que muestre mis datos y la sección mis hábitos, con acceso a la sección de mi Tablero.                                                   | ALTA      | Completada |
-| US08 | Como usuario, quiero cargar, ver, editar, borrar, mis hábitos diarios de alimentación, sueño, ejercicio e hidratación para llevar un seguimiento en mi perfil.                                                 | ALTA      | Completada |
- | US09 | Como usuario, quiero ver barras de progreso semanales/mensuales para motivarme a mejorar en mi Tablero.                                                 | BAJA      | Completada |
-| US12 | Como usuario, quiero ver un resumen general de mi rendimiento en el dashboard.                                                 | BAJA      | Completada |
+| US01 | Como entrenador personal, quiero tener un calendario digital donde pueda ver todas mis clases grupales programadas, para poder organizar mi semana de forma eficiente y no tener conflictos de horario y sobrepoblación.                             | ALTA      | Proceso |
+| US02 | Como cliente de un entrenador personal, quiero poder ver horarios de clases disponibles y reservar mi lugar en una clase específica según mi preferencia.                                                        | ALTA      | Proceso |
+
 
 
 ## 🔄 Sprint Retrospective
