@@ -1,4 +1,8 @@
-# Welcome to the MiCoahFit-v2 wiki!
+<div align="center">
+<img src="https://github.com/1A-Developers-ISPC/MiCoahFit-v2/blob/main/img/logo-micoachfit/icono-color-MiCoachFit.png" width="600" height="450">
+</div>
+<h1 align="center"> 🏋️ Bienvenido a la Wiki de MiCoahFit-v2 </h1>
+<br>
 
 
 ### [Equipo 1ADevelopers]
