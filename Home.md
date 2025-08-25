@@ -14,16 +14,15 @@ Nuestra misión busca resolver se vincula con la complejidad a la que se enfrent
 Especificación completa de requisitos de software del proyecto MiCoachFit-v2.
 
 - [🌊 Workflow](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
-Guía de Workflow de Bienestar Plus: De la Idea a la Implementación.
+Guía de Workflow de MiCoachFit: De la Idea a la Implementación.
 
-- [📈 Diseño del Software ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
+- [📈 Diseño de la App ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
 Guía de Diagramas para Bienestar Plus: Un Lenguaje Visual para la Arquitectura del Sistema.
 
 - [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
 Documentación para mostrar de forma clara y transparente nuestra Implementación del marco de trabajo Scrum en el proyecto MiCoachFit.
 
-- [🧱 Etapa de Maquetado](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
-Informe general acerca de la etapa de maquetado.
+
 
 ---
 
