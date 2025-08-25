@@ -7,7 +7,7 @@ En las siguientes secciones, exploraremos los elementos clave que nos permiten t
 - [🧩 Historias de Usuario]()  
 Listado y detalles de las historias de usuario que definen las funcionalidades del sistema.
 
-- [🏃 Sprints Reviews y Retrospectives]()  
+- [🏃 Sprints Reviews y Retrospectives](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Sprints-Review-y-Retrospective)  
 Documentación sobre las presentaciones con el PO y la retrospectiva de los Sprints del equipo.
 
 - [📝 Sprints Backlog]()  
