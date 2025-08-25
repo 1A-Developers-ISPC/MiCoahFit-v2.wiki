@@ -4,7 +4,7 @@ Aquí te explicamos el "cómo" detrás de nuestro trabajo diario. El workflow es
 
 En esta guía, encontrarás los elementos clave que definen nuestro flujo de trabajo:
 
-- [🌳 Branching](https://github.com/ISPC-Soluciones/)  
+- [🌳 Branching](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Branching)  
 Documento detallando el Flujo de Trabajo y el Sistema de Branching del proyecto.
 
 El objetivo de esta documentación es que cada miembro del equipo, independientemente de su rol, comprenda el camino que sigue una idea desde el backlog hasta la producción. Un workflow claro nos permite trabajar con transparencia, reducir la fricción y enfocarnos en lo más importante: ¡construir un producto increíble!
