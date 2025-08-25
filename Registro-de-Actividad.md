@@ -19,13 +19,13 @@
 
 Fecha | Actividad | Integrante/s |
 -- | -- | -- | 
-28 de junio de 2025 | Daily 1 | Todo el equipo |
-04 de agosto de 2025 | Planning Sprint 0 | Todo el Equipo |
-11 de agosto de 2025 | Daily 3 | Todo el Equipo |
-18 de agosto de 2025 | Daily 4 | Todo el Equipo |
-22 de agosto de 2025 | Daily 5 | Todo el equipo |
-24 de agosto de 2025 | Review Sprint 0 + Entrega documentación Evidencia 4 | Todo el equipo |
-25 de agosto de 2025 | Retrospectiva Sprint 0 | Todo el equipo |
+28/07/2025 | Daily 1 | Todo el equipo |
+04/08/2025 | Planning Sprint 0 | Todo el Equipo |
+11/08/2025 | Daily 3 | Todo el Equipo |
+18/08/2025 | Daily 4 | Todo el Equipo |
+22/08/2025 | Daily 5 | Todo el equipo |
+24/08/2025 | Review Sprint 0 + Entrega documentación Evidencia 4 | Todo el equipo |
+25/08/2025 | Retrospectiva Sprint 0 | Todo el equipo |
 
 # 🗂️ Minutas de Dailys
 
