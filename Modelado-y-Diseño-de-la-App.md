@@ -19,7 +19,7 @@ Cabe aclarar que esto de ningún modo significa "**improvisación**", ya que, au
 Esta guía te proporcionará una visión general de los tipos de diagramas que empleamos en el proyecto y su propósito:
 
 
-- [📈 Diagrama de Clases ]()  
+- [📈 Diagrama de Clases ](https://drive.google.com/file/d/14QO-_GQ1Z-trLJoiIMmzVgl4dzfYi0sV/view)  
 Diagrama de Clases para la aplicacion MiCoachFit.
 
 - [📈 Diagrama de Entidad Relación ]()  
