@@ -1,11 +1,11 @@
 # 🌀 Sprint Review & Retrospective
 
-## 📅 Sprint: `Sprint N°0`
+## 🚩 Sprint: `Sprint N°0`
 
 ---
 
 ## ✅ Sprint Review
-## 📆 Fecha: `XX/08/2025`
+## 📆 Fecha: `24/08/2025`
 
 ### 👥 Participantes:
 - **Scrum Master:** `Carlos Balbastro`
@@ -56,7 +56,7 @@
 - Optimizar los plazos de entrega, de ser posible.
 
 
-## 📅 Sprint: `Sprint N°2`
+## 🚩 Sprint: `Sprint N°2`
 
 ---
 
@@ -100,7 +100,7 @@
 - 
 
 
-## 📅 Sprint: `Sprint N°3`
+## 🚩 Sprint: `Sprint N°3`
 
 ---
 
