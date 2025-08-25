@@ -14,10 +14,10 @@
 
 ### ✅ Historias completadas:
 
-| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
-|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-| US01 | Como entrenador personal, quiero tener un calendario digital donde pueda ver todas mis clases grupales programadas, para poder organizar mi semana de forma eficiente y no tener conflictos de horario y sobrepoblación.                             | ALTA      | Proceso |
-| US02 | Como cliente de un entrenador personal, quiero poder ver horarios de clases disponibles y reservar mi lugar en una clase específica según mi preferencia.                                                        | ALTA      | Proceso |
+| ID   | Historia de Usuario  | Prioridad |  Estado   |
+|------|----------------------|-----------|-----------|
+| US01 | Como entrenador personal, quiero tener un calendario digital donde pueda ver todas mis clases grupales programadas, para poder organizar mi semana de forma eficiente y no tener conflictos de horario y sobrepoblación. | ALTA | Proceso |
+| US02 | Como cliente de un entrenador personal, quiero poder ver horarios de clases disponibles y reservar mi lugar en una clase específica según mi preferencia. | ALTA | Proceso |
 
 
 
@@ -70,9 +70,9 @@
 
 ### ✅ Historias completadas:
 
-| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
-|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-|  |       | S/P      | pendiente |
+| ID   | Historia de Usuario | Prioridad | Estado    |
+|------|---------------------|-----------|-----------|
+|  US0    |               -      | S/P       | pendiente |
 
 
 ## 🔄 Sprint Retrospective
@@ -114,9 +114,9 @@
 
 ### ✅ Historias completadas:
 
-| ID   | Historia de Usuario                                                                                                             | Prioridad | Estado    |
-|------|----------------------------------------------------------------------------------------------------------------------------------|-----------|-----------|
-|   |                              |       |  |
+| ID   | Historia de Usuario | Prioridad | Estado    |
+|------|---------------------|-----------|-----------|
+|   US0   |           -          | S/P       | pendiente |
 
 
 
