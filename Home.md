@@ -16,7 +16,7 @@ Especificación completa de requisitos de software del proyecto MiCoachFit-v2.
 - [🌊 Workflow](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Workflow)  
 Guía de Workflow de MiCoachFit: De la Idea a la Implementación.
 
-- [📈 Diseño de la App ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
+- [📈 Diseño de la App ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Modelado-y-Dise%C3%B1o-de-la-App)  
 Guía de Diagramas para Bienestar Plus: Un Lenguaje Visual para la Arquitectura del Sistema.
 
 - [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Scrum:-Ceremonias-y-Artefactos)  
