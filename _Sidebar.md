@@ -6,6 +6,7 @@
 
 ## [🤹🏻 Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Scrum:-Ceremonias-y-Artefactos)
 * [🏃 Sprints Reviews y Retrospectives](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Sprints-Review-y-Retrospective)
+* [✍🏼 Registro de Actividad](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Registro-de-Actividad)
 
 ## [🌊 Workflow](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Workflow)
 * [🌳 Branching](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Branching)
