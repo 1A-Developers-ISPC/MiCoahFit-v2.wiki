@@ -19,7 +19,7 @@ Guía de Workflow de MiCoachFit: De la Idea a la Implementación.
 - [📈 Diseño de la App ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
 Guía de Diagramas para Bienestar Plus: Un Lenguaje Visual para la Arquitectura del Sistema.
 
-- [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
+- [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Scrum:-Ceremonias-y-Artefactos)  
 Documentación para mostrar de forma clara y transparente nuestra Implementación del marco de trabajo Scrum en el proyecto MiCoachFit.
 
 
