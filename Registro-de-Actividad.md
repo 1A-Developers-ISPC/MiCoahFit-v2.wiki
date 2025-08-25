@@ -8,7 +8,7 @@
 | Darío Bosque                | [@dariodev18](https://github.com/dariodev18)                         | DevTeam              |
 | Eric Heredia                | [@Heredia-Eric](https://github.com/Heredia-Eric)                     | Dev Team             |
 | Kiara Fernandez             | [@kiarafernandez756](https://github.com/kiarafernandez756)           | Dev Team             |
-| Maximino Moyano             | [@nMaxgelMax](https://github.com/MaxgelMax)                          | Dev Team             |
+| Maximino Moyano             | [@MaxgelMax](https://github.com/MaxgelMax)                           | Dev Team             |
 | Tiago Nievas                | [@TiagonievasGH](https://github.com/TiagonievasGH)                   | Dev Team             |
 
 ---
