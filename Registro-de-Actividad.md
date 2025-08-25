@@ -2,8 +2,8 @@
 
 ## 👥 Miembros del Equipo
 
-| Nombre completo             | Usuario de GitHub                                        | Rol en el proyecto         |
-|-----------------------------|----------------------------------------------------------|----------------------------|
+| Nombre completo             | Usuario de GitHub                                                    | Rol en el proyecto   |
+|-----------------------------|----------------------------------------------------------------------|----------------------|
 | Carlos Balbastro            | [@CarlosEduardoBalbastro](https://github.com/CarlosEduardoBalbastro) | Scrum Maste/Dev Team |
 | Darío Bosque                | [@dariodev18](https://github.com/dariodev18)                         | DevTeam              |
 | Eric Heredia                | [@Heredia-Eric](https://github.com/Heredia-Eric)                     | Dev Team             |
@@ -17,15 +17,15 @@
 
 
 
-Fecha | Actividad | Integrante/s | Participación Activa
--- | -- | -- | --
-28 de junio de 2025 | Daily 1 | Todo el equipo | ✅
-04 de agosto de 2025 | Planning Sprint 0 | Todo el Equipo | ✅
-11 de agosto de 2025 | Daily 3 | Todo el Equipo | ✅
-18 de agosto de 2025 | Daily 4 | Todo el Equipo | ✅
-22 de agosto de 2025 | Daily 5 | Todo el equipo | ✅
-24 de agosto de 2025 | Review Sprint 0 + Entrega documentación Evidencia 4 | Todo el equipo | ✅
-25 de agosto de 2025 | Retrospectiva Sprint 0 | Todo el equipo | ✅
+Fecha | Actividad | Integrante/s |
+-- | -- | -- | 
+28 de junio de 2025 | Daily 1 | Todo el equipo |
+04 de agosto de 2025 | Planning Sprint 0 | Todo el Equipo |
+11 de agosto de 2025 | Daily 3 | Todo el Equipo |
+18 de agosto de 2025 | Daily 4 | Todo el Equipo |
+22 de agosto de 2025 | Daily 5 | Todo el equipo |
+24 de agosto de 2025 | Review Sprint 0 + Entrega documentación Evidencia 4 | Todo el equipo |
+25 de agosto de 2025 | Retrospectiva Sprint 0 | Todo el equipo |
 
 # 🗂️ Minutas de Dailys
 
