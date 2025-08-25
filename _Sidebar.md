@@ -11,5 +11,5 @@
 * [🌳 Branching](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Branching)
 
 ## [📈 Modelado y Diseño de la App ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Modelado-y-Dise%C3%B1o-de-la-App)  
-* [📈 Diagrama de Clases ]()
-* [📈 Diagrama de Entidad Relacion ]()  
+* [📈 Diagrama de Clases ](https://drive.google.com/file/d/14QO-_GQ1Z-trLJoiIMmzVgl4dzfYi0sV/view)
+* [📈 Diagrama de Entidad Relación ]()  
