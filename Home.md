@@ -13,7 +13,7 @@ Nuestra misión busca resolver se vincula con la complejidad a la que se enfrent
 - [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/IEEE-830)  
 Especificación completa de requisitos de software del proyecto MiCoachFit-v2.
 
-- [🌊 Workflow](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
+- [🌊 Workflow](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Workflow)  
 Guía de Workflow de MiCoachFit: De la Idea a la Implementación.
 
 - [📈 Diseño de la App ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/)  
