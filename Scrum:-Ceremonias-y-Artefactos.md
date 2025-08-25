@@ -10,7 +10,7 @@ Listado y detalles de las historias de usuario que definen las funcionalidades d
 - [🏃 Sprints Reviews y Retrospectives](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Sprints-Review-y-Retrospective)  
 Documentación sobre las presentaciones con el PO y la retrospectiva de los Sprints del equipo.
 
-- [📝 Sprints Backlog]()  
+- [✍🏼 Registro de Actividad](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Registro-de-Actividad)  
 Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo, durante cada Sprint.
 
 Nuestro objetivo es mantener un proceso claro y transparente que nos permita entregar valor de forma constante a nuestros usuarios.
