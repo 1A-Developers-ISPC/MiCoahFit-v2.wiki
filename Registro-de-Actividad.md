@@ -59,13 +59,13 @@ Fecha | Actividad | Integrante/s |
 
 ---
 
-## 🟢 Daily #4 - Sábado 23 de Agosto de 2025
+## 🟢 Daily #6 - Sábado 23 de Agosto de 2025
 - **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.  
 - **Impedimentos**: Ninguno
 
 ---
 
-## 🟢 Daily #4 - Lunes 25 de Agosto de 2025
+## 🟢 Daily #7 - Lunes 25 de Agosto de 2025
 - **Asistentes**: Carlos Balbastro, Darío Bosque, Eric Heredia, Kiara Fernandez, Maximino Moyano, Tiago Nievas.  
 - **Impedimentos**: Ninguno
 
