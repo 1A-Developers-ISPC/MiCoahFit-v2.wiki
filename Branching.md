@@ -10,7 +10,7 @@ Nos centraremos en **tres niveles de trabajo**, partiendo desde la rama `main`.
 
 La rama `main` representa la **versión estable y de producción** del proyecto.
 
-> ⚠️ **Importante:** Solo se actualiza al final de cada ciclo de _release_.
+⚠️ **Importante:** Solo se actualiza al final de cada ciclo de _release_.
 
 ---
 
@@ -64,16 +64,16 @@ Ejemplo de nomenclatura:
 
 ### 🔁 Sincronización frecuente
 
-> Ejecutar `git pull origin develop` al menos una vez al día para evitar conflictos.
+Ejecutar `git pull origin develop` al menos una vez al día para evitar conflictos.
 
 ### 📤 Push diario
 
-> Subir tus avances cada día, incluso si no terminaste la tarea.
+Subir tus avances cada día, incluso si no terminaste la tarea.
 
 ### 🔀 Merge a `develop`
 
-> Solo cuando la funcionalidad esté completa y testeada.
-> Realizarlo mediante un **Pull Request (PR)**.
+Solo cuando la funcionalidad esté completa y testeada.
+Realizarlo mediante un **Pull Request (PR)**.
 
 ---
 
