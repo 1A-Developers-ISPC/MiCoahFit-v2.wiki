@@ -11,6 +11,6 @@
   
 
 ## [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Scrum:-Ceremonias-y-Artefactos) 
-* [📝 Registro de Actividad]() 
+* [📝 Registro de Actividad](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Registro-de-Actividad) 
 * [🏃 Sprints Reviews y Retrospectives]()  
 
