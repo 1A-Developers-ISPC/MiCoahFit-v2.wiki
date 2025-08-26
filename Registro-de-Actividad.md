@@ -18,7 +18,7 @@
 
 
 Fecha | Actividad | Integrante/s |
--- | -- | -- | --
+-- | -- | -- |
 04/08/2025 | Sprint Plannig - Sprint 0 | Todo el Equipo |
 11/08/2025 | Daily 2 | Todo el Equipo |
 18/08/2025 | Daily 3 | Todo el Equipo | 
