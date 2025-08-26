@@ -1,21 +1,16 @@
 # Secciones
 
-## [🏠 Home](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki)  
+## [🏠 Home]()  
 
-## [📄 Documento IEEE 830](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/documento-IEE830)  
+## [📄 Documento IEEE 830]()  
 
-## [🌊 Workflow](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Workflow)  
-* [✅ Definition of Done](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Definition-of-Done-(Definici%C3%B3n-de-Completado))
-* [🌳 Branching](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Branching) 
+## [🌊 Workflow]()  
+* [🌳 Branching]() 
 
-## [📈 Modelado y Diseño del Software ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Modelado-y-Dise%C3%B1o)  
-* [👤 Casos de Uso](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Casos-de-Uso)  
-* [📈 Diagrama de Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Clases)
-* [📈 Diagrama de Paquetes y Clases ](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Diagrama-de-Paquetes-y-Clases-del-Sistema)  
+## [📈 Modelado y Diseño del Software ]()  
+  
 
-## [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Scrum:-Ceremonias-y-Artefactos) 
-* [🧩 Historias de Usuario](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Historias-de-Usuario)  
-* [🏃 Sprints Reviews y Retrospectives](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Sprints-Review-y-Retrospective)  
-* [📝 Registro de Actividad](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Registro-de-Actividad) 
+## [🤹🏻Scrum: Ceremonias y Artefactos]() 
+* [📝 Registro de Actividad]() 
+* [🏃 Sprints Reviews y Retrospectives]()  
 
-## [🧱 Etapa de Maquetado](https://github.com/ISPC-Soluciones/Bienestar-Plus/wiki/Etapa-de-Maquetado)  
