@@ -22,7 +22,6 @@ Guía de Diagramas para MiCoachFit-v2: Un Lenguaje Visual para la Arquitectura d
 - [🤹🏻Scrum: Ceremonias y Artefactos]()  
 Documentación para mostrar de forma clara y transparente nuestra Implementación del marco de trabajo Scrum en el proyecto MiCoachFit-v2.
 
-
 ---
 
 ## 🚀 ¿Qué encontrarás aquí?
