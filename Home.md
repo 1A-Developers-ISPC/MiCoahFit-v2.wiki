@@ -10,16 +10,16 @@ La visión principal es proporcionar a los entrenadores una herramienta intuitiv
 
 ## 📚 Secciones de la Wiki
 
-- [📄 Documento IEEE 830]()  
+- [📄 Documento IEEE 830](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Documento-IEE830)  
 Especificación completa de requisitos de desarrollo del proyecto MiCoachFit-v2.
 
-- [🌊 Workflow]()  
+- [🌊 Workflow](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Workflow)  
 Guía de Workflow de MiCoahFit-v2: De la Idea a la Implementación.
 
-- [📈 Diseño de la App ]()  
+- [📈 Modelado y Diseño de la App ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Modelado-y-Dise%C3%B1o-de-la-App)  
 Guía de Diagramas para MiCoachFit-v2: Un Lenguaje Visual para la Arquitectura de la App.
 
-- [🤹🏻Scrum: Ceremonias y Artefactos]()  
+- [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Scrum:-Ceremonias-y-Artefactos)  
 Documentación para mostrar de forma clara y transparente nuestra Implementación del marco de trabajo Scrum en el proyecto MiCoachFit-v2.
 
 ---
