@@ -10,7 +10,7 @@
 ## [📈 Modelado y Diseño del Software ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Modelado-y-Dise%C3%B1o-de-la-App)  
   
 
-## [🤹🏻Scrum: Ceremonias y Artefactos]() 
+## [🤹🏻Scrum: Ceremonias y Artefactos](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Scrum:-Ceremonias-y-Artefactos) 
 * [📝 Registro de Actividad]() 
 * [🏃 Sprints Reviews y Retrospectives]()  
 
