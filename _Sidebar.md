@@ -7,7 +7,7 @@
 ## [🌊 Workflow](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Workflow)  
 * [🌳 Branching](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Branching) 
 
-## [📈 Modelado y Diseño del Software ]()  
+## [📈 Modelado y Diseño del Software ](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Modelado-y-Dise%C3%B1o-de-la-App)  
   
 
 ## [🤹🏻Scrum: Ceremonias y Artefactos]() 
