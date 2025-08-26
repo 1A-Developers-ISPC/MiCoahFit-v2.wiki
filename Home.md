@@ -4,7 +4,7 @@
 
 <h1 align="center"> 🏋️ Bienvenido a la Wiki de MiCoachFit-v2 </h1>
 <br>
-MiCoachFit es una aplicación web diseñada para facilitar a los entrenadores personales la gestión de la reserva de turnos para sus clases grupales, permitiéndoles establecer límites de asistencia para garantizar un seguimiento personalizado.
+MiCoachFit-v2 es una aplicación web diseñada para facilitar a los entrenadores personales la gestión de la reserva de turnos para sus clases grupales, permitiéndoles establecer límites de asistencia para garantizar un seguimiento personalizado.
 
 La visión principal es proporcionar a los entrenadores una herramienta intuitiva para organizar sus horarios, controlar la capacidad de sus clases y ofrecer a sus clientes una forma sencilla de reservar su lugar.
 
@@ -34,7 +34,7 @@ Documentación para mostrar de forma clara y transparente nuestra Implementació
 - Participación activa de los integrantes del equipo.
 - Visión de la evolución del proyecto.
 
-Gracias por visitar la Wiki de **BienestarPlus**. ¡Esperamos que disfrutes explorando nuestro proyecto!
+Gracias por visitar la Wiki de **MiCoachFit-v2**. ¡Esperamos que disfrutes explorando nuestro proyecto!
 
 ---
 
