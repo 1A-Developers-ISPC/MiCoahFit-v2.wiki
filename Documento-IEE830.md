@@ -32,7 +32,7 @@ Quedan fuera del alcance en esta etapa funcionalidades como pagos en línea, seg
 
 | Nombre | Rol | Categoría Profesional | Responsabilidad | Información de Contacto |
 |--------|-----|-----------------------|-----------------|-------------------------|
-| Carlos Balbastro | Scrum Master | Estudiante | Desarrollo | sbustos12345@gmail.com |
+| Carlos Balbastro | Scrum Master | Estudiante | Desarrollo | caebalbastro@gmail.com |
 | Dario Bosque | Developer | Estudiante | Desarrollo | dariobosque@gmail.com |
 | Eric Heredia | Developer | Estudiante | Desarrollo | ericvheredia@gmail.com |
 | Maximino Moyano | Developer | Estudiante | Desarrollo | maxgelmax21@gmail.com |
