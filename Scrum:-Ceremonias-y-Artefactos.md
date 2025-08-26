@@ -7,7 +7,7 @@ En las siguientes secciones, exploraremos los elementos clave que nos permiten t
 - [📝 Registro de Actividad](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Registro-de-Actividad)
 Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo, durante cada Sprint.
 
-- [🏃 Sprints Reviews y Retrospectives]()  
+- [🏃 Sprints Reviews y Retrospectives](https://github.com/1A-Developers-ISPC/MiCoahFit-v2/wiki/Sprints-Review-y-Retrospective)  
 Documentación sobre las presentaciones con el PO y la retrospectiva de los Sprints del equipo.
 
 Nuestro objetivo es mantener un proceso claro y transparente que nos permita entregar valor de forma constante a nuestros usuarios.
