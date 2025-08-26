@@ -15,8 +15,6 @@
 
 ## 📢 Novedades del Equipo
 
-
-
 Fecha | Actividad | Integrante/s |
 -- | -- | -- |
 04/08/2025 | Sprint Plannig - Sprint 0 | Todo el Equipo |
