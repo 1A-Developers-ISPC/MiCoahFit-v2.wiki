@@ -4,7 +4,7 @@ Aquí encontrarás una guía práctica sobre cómo aplicamos el marco de trabajo
 
 En las siguientes secciones, exploraremos los elementos clave que nos permiten trabajar de manera colaborativa y eficiente:
 
-- [📝 Sprints Backlog]()  
+- [📝 Registro de Actividad]()
 Cronograma de actividades, reuniones, decisiones y avances del equipo de trabajo, durante cada Sprint.
 
 - [🏃 Sprints Reviews y Retrospectives]()  
