@@ -11,6 +11,8 @@
 - **Scrum Master:** `Carlos Balbastro`
 - **Dev Team:** `Eric Heredia, Rubén Darío Bosque, Kiara Fernandez, Santiago Javier Nievas, Maximino Moyano`
 
+- **Notas**
+Reunión para corregir el documento IEEE 830 y prepararnos para la grabación del video con la explicación de nuestra historia, organización, metas y objetivos
 
 ## 🔄 Sprint Retrospective
 
